@@ -7,7 +7,7 @@ package visitapapa;
 
 /**
  *
- * @author Pacoep
+ * @author Sergio Rodriguez
  */
 
 
